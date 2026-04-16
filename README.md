@@ -134,3 +134,10 @@ unknown-rule rejection, multi-file runs.
 ## License
 
 MIT — see `LICENSE`.
+
+<!-- sen-publish:links -->
+## Links
+
+- 📝 記事: https://sen.ltd/portfolio/articles/yaml-lint/
+- 📝 dev.to: https://dev.to/sendotltd/writing-a-yaml-linter-in-rust-because-yaml-is-secretly-terrible-58en
+<!-- /sen-publish:links -->
